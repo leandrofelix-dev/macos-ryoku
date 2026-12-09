@@ -1,0 +1,27 @@
+{
+  "id": "macos-ryoku",
+  "name": "macOS Ryoku",
+  "version": "1.0.0",
+  "path": "lockscreens/macos-ryoku",
+  "author": "Felix",
+  "upstream": "https://github.com/leandrofelix-dev/macos-ryoku",
+  "summary": "A macOS-structured lockscreen adapted to Ryoku's live palette, wallpaper, and typography.",
+  "description": "A clean macOS-inspired lock and SDDM greeter built for Ryoku: full-bleed live desktop wallpaper, whisper-quiet top-right status bar (keyboard layout, network, battery, clock), centered circular avatar and frosted password pill with cancel and hint/submit actions, and bottom-center Shut Down, Restart, and Sleep controls. Follows Ryoku's 3-layer Material palette, configured font family, fingerprint hints, and FIDO2 security-key prompts.",
+  "tags": [
+    "macos",
+    "minimal",
+    "adaptive",
+    "wallpaper",
+    "modern"
+  ],
+  "accent": "#b7cda6",
+  "surface": "#131411",
+  "preview": "assets/preview.webp",
+  "screenshots": [
+    "assets/shot-1.png"
+  ],
+  "manifest": "manifest.json",
+  "manifestSha256": "ffeff839534c9c94a668f14a9c33c60e33225739bb977240d7d12fe1707a57db",
+  "official": false,
+  "lastUpdated": "2026-12-09"
+}
