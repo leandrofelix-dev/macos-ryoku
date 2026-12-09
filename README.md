@@ -22,6 +22,7 @@ A clean macOS-structured lockscreen and SDDM greeter built specifically for **Ry
 | `background` | _(empty)_ | Leave empty to follow Ryoku's live wallpaper, or set a custom image path. |
 | `confirmPower` | `true` | Require a second click within 3.5s before Shut Down or Restart runs. |
 | `scrimOpacity` | `0.22` | Subtle backdrop veil strength (`0.0`–`0.75`) for contrast over bright wallpapers. |
+| `blurRadius` | `42` | Wallpaper blur radius in pixels (`0` to disable, `0`–`128`). |
 
 ## Local Usage
 
